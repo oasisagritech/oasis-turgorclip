@@ -88,6 +88,9 @@ No wiring or firmware fault was found; the FDC1004 register values were checked 
 2. Hao Y, Hua Y, Li X, Gao X, Chen J (2021). Electrical Properties Predict Wheat Leaf Moisture. *Transactions of the ASABE*. https://doi.org/10.13031/trans.14210
 3. Zimmermann D, Reuss R, Westhoff M, Geßner P, Bauer W, Bamberg E, Bentrup FW, Zimmermann U (2008). A novel, non-invasive, online-monitoring, versatile and easy plant-based probe for measuring leaf water status. *Journal of Experimental Botany*. https://doi.org/10.1093/jxb/ern171
 
+## Cite
+Haddad H. (2026). TurgorClip v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25200725
+
 ## License
 
 Software: MIT (`LICENSE`). Hardware design: CERN-OHL-P-2.0 (`LICENSE-HARDWARE.txt`). Documentation and data: CC BY 4.0 (`LICENSE-DOCS.txt`).
