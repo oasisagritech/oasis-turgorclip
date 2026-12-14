@@ -1,0 +1,10 @@
+variant,ref,part,spec,qty,unit_usd_low,unit_usd_high,source
+node,U1,Logger,ESP32-S3 DevKitC-1,1,8,8,Choose a board with the named pins exposed
+node,SD1,Storage,3.3 V SPI microSD socket and 16 GB FAT32 card,1,5,5,Use a non-level-shifting socket
+node,RTC1,Clock,DS3231 and matching backup cell,1,3,3,3.3 V pull-ups; use a non-charging holder for a primary cell
+node,BOX1,Housing,"Shaded gasketed box with glands, wire, connectors and passives",1,5,5,Local electrical supplier; check sealing after drilling
+node,PSU1,Power,Regulated 5 V USB battery pack and lead,1,7,7,Check run time and always-on output under the real load
+node,U3,Converter,FDC1004 breakout,1,9,9,Mount at the hinge
+node,E1,Electrodes,Insulated two-sided PCB pads and copper gap plates,1,3,3,Local PCB shop
+node,C1,Clip,"Parallel jaws, foam rim, leaf spring, cable support",1,3,3,Print in ASA or bend a small bracket
+node,S1,Temperature,10 kΩ B3950 NTC and 10 kΩ 1% divider,1,1,1,Small bead at the pad edge
