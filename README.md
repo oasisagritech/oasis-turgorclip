@@ -91,3 +91,7 @@ No wiring or firmware fault was found; the FDC1004 register values were checked 
 ## License
 
 Software: MIT (`LICENSE`). Hardware design: CERN-OHL-P-2.0 (`LICENSE-HARDWARE.txt`). Documentation and data: CC BY 4.0 (`LICENSE-DOCS.txt`).
+
+## 3D-printable parts
+
+OpenSCAD source and STL files are in [`hardware/3d/`](hardware/3d/). [Turn them in 3D](https://oasisagritech.org/designs/turgorclip/). CAD only: not yet sliced, printed or fit-checked.
