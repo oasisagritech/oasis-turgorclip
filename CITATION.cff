@@ -3,11 +3,10 @@ cff-version: 1.2.0
 message: If you use this work, please cite it as below.
 type: software
 title: 'TurgorClip: clip-on leaf capacitance and thickness logger'
-abstract: TurgorClip software prototype for leaf and gap channels. Synthetic capacitance codes decoded
-  to +2.25 and −0.75 pF. The missing-ready case produced missing values, followed by recovery. The desktop
-  build runs the actual setup and loop functions with synthetic peripheral responses and a virtual clock.
-  Hardware throughput, analog behavior and board toolchain compatibility remain unverified. Physical calibration
-  and field validation are pending.
+abstract: 'A padded leaf clip with a capacitance converter, a jaw-gap reference and a thermistor that
+  logs through the night, with a parts list, starter firmware and a protocol against relative water content.
+  Concept: nothing has been built or measured.
+  Version 0.2.0 adds published software checks on synthetic data (SOFTWARE-EVIDENCE.md); the stage is still concept.'
 authors:
 - given-names: Hicham
   family-names: Haddad
