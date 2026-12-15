@@ -1,0 +1,27 @@
+$ python -m pytest -p no:cacheprovider -q -rA
+
+.....                                                                    [100%]
+=================================== PASSES ====================================
+__________________________ test_sketches_type_check ___________________________
+---------------------------- Captured stdout call -----------------------------
+turgorclip.ino OK
+_________________________________ test_replay _________________________________
+---------------------------- Captured stdout call -----------------------------
+run.cpp
+
+turgorclip: 5 synthetic CSV rows verified from setup() and loop()
+
+=========================== short test summary info ===========================
+PASSED sim/test_firmware.py::test_sketches_type_check
+PASSED sim/test_model.py::test_leaf_pads_inside_converter_range
+PASSED sim/test_model.py::test_gap_plates_inside_converter_range
+PASSED sim/test_model.py::test_thermistor_midpoint_is_25_c
+PASSED sim/test_replay.py::test_replay
+5 passed in 6.85s
+
+$ python sim/host/replay.py ../../evidence/turgorclip
+
+run.cpp
+turgorclip: 5 synthetic CSV rows verified from setup() and loop()
+
+Result: 5 passed

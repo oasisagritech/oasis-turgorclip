@@ -1,8 +1,9 @@
 # TurgorClip · Capacitive Leaf Hydration & Rehydration Sensor
 
-Crops & Water · Plant Bio-Signals & Physiology · Concept
+**Software prototype (TRL 3)** · Leaf and gap channels. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
 
-Stage: Concept (TRL 2). Literature basis, parts list and test protocol published; next milestone is a bench build.
+Crops & Water · Plant Bio-Signals & Physiology
+
 
 A padded clip records leaf capacitance, jaw spacing and surface temperature through the night. Paired leaf samples test whether the readings follow water loss and recovery after irrigation.
 
@@ -89,7 +90,7 @@ No wiring or firmware fault was found; the FDC1004 register values were checked 
 3. Zimmermann D, Reuss R, Westhoff M, Geßner P, Bauer W, Bamberg E, Bentrup FW, Zimmermann U (2008). A novel, non-invasive, online-monitoring, versatile and easy plant-based probe for measuring leaf water status. *Journal of Experimental Botany*. https://doi.org/10.1093/jxb/ern171
 
 ## Cite
-Haddad H. (2026). TurgorClip v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25200725
+Haddad H. (2026). TurgorClip v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25200725
 
 ## License
 
