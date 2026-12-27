@@ -67,11 +67,11 @@ module clip_jaw(lower=false) {       // faces meet at the pivot height, 1 mm apa
   }
 }
 
-if (part == "box-base") logger_base();
-if (part == "box-lid") logger_lid();
-if (part == "jaw-upper") clip_jaw(false);
-if (part == "jaw-lower") clip_jaw(true);
-if (part == "all") {
+mat_scale() if (part == "box-base") logger_base();
+mat_scale() if (part == "box-lid") logger_lid();
+mat_scale() if (part == "jaw-upper") clip_jaw(false);
+mat_scale() if (part == "jaw-lower") clip_jaw(true);
+mat_scale() if (part == "all") {
   translate([0, 0, 0]) logger_base();
   translate([0, 95, 0]) logger_lid();
   translate([140, 0, 0]) clip_jaw(false);
