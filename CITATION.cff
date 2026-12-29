@@ -5,14 +5,14 @@ type: software
 title: 'TurgorClip: clip-on leaf capacitance and thickness logger'
 abstract: 'A padded leaf clip with a capacitance converter, a jaw-gap reference and a thermistor that
   logs through the night, with a parts list, starter firmware and a protocol against relative water content.
-  Concept: nothing has been built or measured.
-  Version 0.2.0 adds published software checks on synthetic data (SOFTWARE-EVIDENCE.md); the stage is still concept.'
+  Concept: nothing has been built or measured. Version 0.2.0 adds published software checks on synthetic
+  data (SOFTWARE-EVIDENCE.md); the stage is still concept.'
 authors:
 - given-names: Hicham
   family-names: Haddad
   affiliation: Oasis Agritech
   orcid: https://orcid.org/0009-0006-3958-1190
-version: 0.2.0
+version: 0.3.0
 license: MIT
 repository-code: https://github.com/oasisagritech/oasis-turgorclip
 url: https://oasisagritech.org/products/turgorclip/
